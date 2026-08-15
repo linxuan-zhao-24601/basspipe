@@ -1,0 +1,11 @@
+# basspipe — 核心依赖
+# torch/torchaudio 需要带 CUDA 的版本, 见 README 安装说明
+demucs>=4.0.1
+torchcrepe>=0.0.23
+librosa>=0.10
+mido>=1.3
+soundfile>=0.12
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+imageio-ffmpeg>=0.4

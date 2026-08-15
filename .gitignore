@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 生成产物 (每首歌的输出目录)
+out/
+out_*/
+out_*\
+!out_*/.gitkeep
+
+# 你的歌曲 (不入库)
+music/
+
+# 测试曲生成物 (脚本保留, 音频不入库)
+examples/*.wav
+examples/*.mp3
+
+# 日志与临时文件
+*.log
+install.log
